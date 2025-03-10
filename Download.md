@@ -1,5 +1,3 @@
-# Descargas
-
 Para descargar un backup puedes usar los filtros de consola, region y filtrar por el nombre tambien
 
 ![](https://i.ibb.co/8LgHHYZr/Captura-de-pantalla-42.png)
