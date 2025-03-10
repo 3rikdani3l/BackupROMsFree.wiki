@@ -1,5 +1,3 @@
-# Configuraciones
-
 Para acceder a la pantalla de configuraciones, ubicamos el cursor en el menu y damos clic en la opcion configuraciones.
 ***
 **En la cual aparecen las siguientes opciones:**
