@@ -1,4 +1,4 @@
 # Bienvenido Backup ROMs Free
-* **Listas de backups**
+* **[Lista de Backups](https://github.com/3rikdani3l/BackupROMsFree/wiki/Backups)**
 * **Configuraciones**
 * **Descargas**
